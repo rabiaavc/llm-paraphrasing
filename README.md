@@ -11,6 +11,7 @@ A local LLM (via Ollama, no cloud APIs) rewrites casual English paragraphs in a 
 | `metrics.py` | Corpus BLEU and chrF (`sacrebleu`), mean sentence METEOR (`NLTK`) |
 | `experiment_log.py` | Saves every run (config, outputs, scores) and summarises runs |
 | `evaluation.ipynb` | Prompt and model selection, temperature study, determinism, metric disagreements, few-shot, BERTScore |
+| `a1_prompt_line.ipynb` | Effect of removing one prompt sentence (5 development samples) |
 | `e2_batch.ipynb` | One-by-one vs single-prompt processing of 5 paragraphs |
 | `g1_model_size.ipynb` | Qwen3 4B vs 8B comparison |
 | `results/` | Saved runs and the temperature plot |
