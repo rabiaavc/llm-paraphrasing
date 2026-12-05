@@ -1,0 +1,8 @@
+{
+  "bleu": 20.024324847410455,
+  "meteor": 46.80117991084875,
+  "chrf": 53.47616673035831,
+  "bleu_signature": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0",
+  "chrf_signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.6.0",
+  "seconds_per_sample": 5.766857769489288
+}

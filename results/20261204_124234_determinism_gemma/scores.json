@@ -1,0 +1,25 @@
+{
+  "determinism": [
+    {
+      "temperature": 0.1,
+      "same_seed_identical": 5,
+      "avg_unique_outputs_3_seeds": 1.8,
+      "bleu_min": 20.1600156768176,
+      "bleu_max": 20.96905956842408
+    },
+    {
+      "temperature": 0.7,
+      "same_seed_identical": 5,
+      "avg_unique_outputs_3_seeds": 2.8,
+      "bleu_min": 18.96108919543267,
+      "bleu_max": 20.57274558500907
+    },
+    {
+      "temperature": 1.2,
+      "same_seed_identical": 5,
+      "avg_unique_outputs_3_seeds": 3.0,
+      "bleu_min": 19.158541998431204,
+      "bleu_max": 20.308271052879125
+    }
+  ]
+}

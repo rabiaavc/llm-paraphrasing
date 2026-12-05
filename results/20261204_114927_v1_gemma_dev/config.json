@@ -1,0 +1,13 @@
+{
+  "model": "gemma3:4b",
+  "temperature": 0.1,
+  "seed": 42,
+  "num_ctx": 4096,
+  "num_predict": 300,
+  "top_p": 0.9,
+  "top_k": 40,
+  "repeat_penalty": 1.1,
+  "n_samples": 20,
+  "ollama_version": "ollama version is 0.40.17",
+  "system_prompt": "You are an academic editor. Rewrite the user's text in a formal academic style. Keep the same meaning. Do not add or remove information. Keep numbers, names and citations unchanged. Output only the rewritten text, with no introduction or explanation."
+}
