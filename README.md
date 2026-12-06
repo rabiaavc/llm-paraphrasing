@@ -14,6 +14,7 @@ A local LLM (via Ollama, no cloud APIs) rewrites casual English paragraphs in a 
 | `a1_prompt_line.ipynb` | Effect of removing one prompt sentence (5 development samples) |
 | `e2_batch.ipynb` | One-by-one vs single-prompt processing of 5 paragraphs |
 | `g1_model_size.ipynb` | Qwen3 4B vs 8B comparison |
+| `live_demo.ipynb` | Short live demo used in the video (14 + 10 model calls, nothing is saved) |
 | `results/` | Saved runs and the temperature plot |
 
 ## Data
